@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the article below."
+title: "Cross-dataset transfer in network intrusion detection: code and experimental artifacts"
+type: software
+authors:
+  - family-names: Tonkal
+    given-names: Özgür
+    orcid: "https://orcid.org/0000-0001-7219-9053"
+    affiliation: "Department of Software Engineering, Samsun University, Türkiye"
+repository-code: "https://github.com/ozgurtonkal/When-Does-Cross-Dataset-Transfer-Help-in-Network-Intrusion-Detection"
+license: MIT
+keywords:
+  - network intrusion detection
+  - cross-dataset generalization
+  - transfer learning
+  - domain shift
+preferred-citation:
+  type: article
+  title: "When Does Cross-Dataset Transfer Help in Network Intrusion Detection? Failure Anatomy, Negative Alignment Results, and the Minimal Target Label Budget"
+  authors:
+    - family-names: Tonkal
+      given-names: Özgür
+      orcid: "https://orcid.org/0000-0001-7219-9053"
+  journal: "Security and Privacy"

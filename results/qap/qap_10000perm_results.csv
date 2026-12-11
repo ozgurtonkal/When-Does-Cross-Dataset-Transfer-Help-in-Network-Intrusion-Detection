@@ -1,0 +1,9 @@
+estimator,budget,target_labels,spearman_rho,qap_p_value,outcome
+MMD (RBF Kernel),m=0,False,-0.1042,0.681,Failed (statistically null; p > 0.05)
+CORAL,m=0,False,0.0815,0.294,Failed (statistically null; p > 0.05)
+Proxy-A-Distance (PAD),m=0,False,0.149,0.162,Failed (statistically null; p > 0.05)
+Pre-Specified Cov_V3.1,m=0,False,-0.3106,0.025,Failed (degenerate: 36/52 exact 0)
+DCI_probe (Primary Metric),m=100,False,-0.1583,0.1409,Negative confirmatory result
+Direct_Probe_Bal (LightGBM),m=100,True,-0.9454,0.0001,Strong baseline correlation
+Direct_Probe_Bal (Random Forest),m=100,True,-0.902,0.0001,Strong baseline correlation
+Direct_Probe_Bal (MLP),m=100,True,-0.8916,0.0001,Strong baseline correlation

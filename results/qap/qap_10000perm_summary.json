@@ -1,0 +1,72 @@
+{
+  "test_name": "Rectangular Quadratic Assignment Procedure (QAP)",
+  "permutations": 10000,
+  "matrix_dimensions": "14 sources x 4 hold-out targets (52 valid directed pairs)",
+  "permutation_scheme": "10 development rows permuted independently; 4 hold-out row and column indices permuted jointly",
+  "results": [
+    {
+      "estimator": "MMD (RBF Kernel)",
+      "budget": "m=0",
+      "target_labels": false,
+      "spearman_rho": -0.1042,
+      "qap_p_value": 0.681,
+      "outcome": "Failed (statistically null; p > 0.05)"
+    },
+    {
+      "estimator": "CORAL",
+      "budget": "m=0",
+      "target_labels": false,
+      "spearman_rho": 0.0815,
+      "qap_p_value": 0.294,
+      "outcome": "Failed (statistically null; p > 0.05)"
+    },
+    {
+      "estimator": "Proxy-A-Distance (PAD)",
+      "budget": "m=0",
+      "target_labels": false,
+      "spearman_rho": 0.149,
+      "qap_p_value": 0.162,
+      "outcome": "Failed (statistically null; p > 0.05)"
+    },
+    {
+      "estimator": "Pre-Specified Cov_V3.1",
+      "budget": "m=0",
+      "target_labels": false,
+      "spearman_rho": -0.3106,
+      "qap_p_value": 0.025,
+      "outcome": "Failed (degenerate: 36/52 exact 0)"
+    },
+    {
+      "estimator": "DCI_probe (Primary Metric)",
+      "budget": "m=100",
+      "target_labels": false,
+      "spearman_rho": -0.1583,
+      "qap_p_value": 0.1409,
+      "outcome": "Negative confirmatory result"
+    },
+    {
+      "estimator": "Direct_Probe_Bal (LightGBM)",
+      "budget": "m=100",
+      "target_labels": true,
+      "spearman_rho": -0.9454,
+      "qap_p_value": 0.0001,
+      "outcome": "Strong baseline correlation"
+    },
+    {
+      "estimator": "Direct_Probe_Bal (Random Forest)",
+      "budget": "m=100",
+      "target_labels": true,
+      "spearman_rho": -0.902,
+      "qap_p_value": 0.0001,
+      "outcome": "Strong baseline correlation"
+    },
+    {
+      "estimator": "Direct_Probe_Bal (MLP)",
+      "budget": "m=100",
+      "target_labels": true,
+      "spearman_rho": -0.8916,
+      "qap_p_value": 0.0001,
+      "outcome": "Strong baseline correlation"
+    }
+  ]
+}

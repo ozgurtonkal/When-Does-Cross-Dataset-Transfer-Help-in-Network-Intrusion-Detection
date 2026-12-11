@@ -1,0 +1,15 @@
+# Third-party datasets and derived parquet files are not redistributed
+data/*
+!data/README.md
+outputs/
+*.parquet
+*.pcap
+*.pcapng
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.DS_Store

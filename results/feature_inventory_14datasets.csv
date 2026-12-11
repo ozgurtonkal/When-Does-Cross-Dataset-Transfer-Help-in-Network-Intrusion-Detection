@@ -1,0 +1,15 @@
+dataset,split,n_rows,attack_rate,n_features,features
+BoT_IoT,Dev,100000,0.9263,16,bwd_bytes;bwd_pkts;dst_port_iana;flow_bytes_s;flow_duration;flow_pkts_s;fwd_bytes;fwd_pkts;label_5class;pkt_len_max;pkt_len_mean;pkt_len_min;pkt_len_std;proto;tot_bytes;tot_pkts
+CICIDS2017,Dev,100000,0.0896,26,ack_cnt;bwd_bytes;bwd_pkts;dst_port_iana;fin_cnt;flow_bytes_s;flow_duration;flow_pkts_s;fwd_bytes;fwd_pkts;iat_max;iat_mean;iat_min;iat_std;label_5class;pkt_len_max;pkt_len_mean;pkt_len_min;pkt_len_std;proto;psh_cnt;rst_cnt;syn_cnt;tot_bytes;tot_pkts;urg_cnt
+CICIoT2023,Dev,100000,0.9766,18,ack_cnt;fin_cnt;flow_bytes_s;flow_duration;flow_pkts_s;iat_mean;label_5class;pkt_len_max;pkt_len_mean;pkt_len_min;pkt_len_std;proto;psh_cnt;rst_cnt;syn_cnt;tot_bytes;tot_pkts;urg_cnt
+CIC_DDoS2019,HoldOut,100000,0.7531,21,ack_cnt;bwd_pkts;fin_cnt;flow_bytes_s;flow_duration;flow_pkts_s;fwd_pkts;iat_max;iat_mean;iat_min;iat_std;pkt_len_max;pkt_len_mean;pkt_len_min;pkt_len_std;proto;psh_cnt;rst_cnt;syn_cnt;tot_pkts;urg_cnt
+CIDDS_001,Dev,100000,0.0086,14,ack_cnt;fin_cnt;flow_bytes_s;flow_duration;flow_pkts_s;label_5class;pkt_len_mean;proto;psh_cnt;rst_cnt;syn_cnt;tot_bytes;tot_pkts;urg_cnt
+CSE_CIC_IDS2018,Dev,100000,0.575,26,ack_cnt;bwd_bytes;bwd_pkts;dst_port_iana;fin_cnt;flow_bytes_s;flow_duration;flow_pkts_s;fwd_bytes;fwd_pkts;iat_max;iat_mean;iat_min;iat_std;label_5class;pkt_len_max;pkt_len_mean;pkt_len_min;pkt_len_std;proto;psh_cnt;rst_cnt;syn_cnt;tot_bytes;tot_pkts;urg_cnt
+CTU_13,Dev,100000,0.0188,10,bwd_bytes;flow_bytes_s;flow_duration;flow_pkts_s;fwd_bytes;label_5class;pkt_len_mean;proto;tot_bytes;tot_pkts
+Edge_IIoTset,Dev,99999,0.5498,11,ack_cnt;dst_port_iana;fin_cnt;flow_duration;label_5class;pkt_len_mean;proto;rst_cnt;syn_cnt;tot_bytes;tot_pkts
+HIKARI_2021,Dev,100000,0.0219,26,ack_cnt;bwd_bytes;bwd_pkts;dst_port_iana;fin_cnt;flow_bytes_s;flow_duration;flow_pkts_s;fwd_bytes;fwd_pkts;iat_max;iat_mean;iat_min;iat_std;label_5class;pkt_len_max;pkt_len_mean;pkt_len_min;pkt_len_std;proto;psh_cnt;rst_cnt;syn_cnt;tot_bytes;tot_pkts;urg_cnt
+ISCX_IDS2012,HoldOut,100000,0.1968,23,ack_cnt;bwd_bytes;bwd_pkts;fin_cnt;flow_bytes_s;flow_duration;flow_pkts_s;fwd_bytes;fwd_pkts;iat_max;iat_mean;iat_min;iat_std;pkt_len_max;pkt_len_mean;pkt_len_min;pkt_len_std;psh_cnt;rst_cnt;syn_cnt;tot_bytes;tot_pkts;urg_cnt
+NSL_KDD,HoldOut,100000,0.4796,10,bwd_bytes;bwd_pkts;flow_bytes_s;flow_duration;flow_pkts_s;fwd_bytes;fwd_pkts;proto;tot_bytes;tot_pkts
+TON_IoT,Dev,100000,0.7631,13,bwd_bytes;bwd_pkts;dst_port_iana;flow_bytes_s;flow_duration;flow_pkts_s;fwd_bytes;fwd_pkts;label_5class;pkt_len_mean;proto;tot_bytes;tot_pkts
+UNSW_NB15,Dev,100000,0.6289,13,bwd_bytes;bwd_pkts;flow_bytes_s;flow_duration;flow_pkts_s;fwd_bytes;fwd_pkts;iat_mean;label_5class;pkt_len_mean;proto;tot_bytes;tot_pkts
+WUSTL_IIoT_2021,HoldOut,100000,0.0729,11,bwd_bytes;bwd_pkts;flow_bytes_s;flow_duration;flow_pkts_s;fwd_bytes;fwd_pkts;pkt_len_mean;proto;tot_bytes;tot_pkts

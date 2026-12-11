@@ -1,0 +1,2 @@
+Dataset,Clean_Rows,Attack_Rate,Dev_Overlap,Leakage_Cols,Status,Features
+WUSTL_IIoT_2021,100000,0.0729,11,0,PASS,"bwd_bytes, bwd_pkts, flow_bytes_s, flow_duration, flow_pkts_s, fwd_bytes, fwd_pkts, pkt_len_mean, proto, tot_bytes, tot_pkts"
