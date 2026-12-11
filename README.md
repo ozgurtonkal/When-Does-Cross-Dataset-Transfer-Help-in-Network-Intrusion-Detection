@@ -47,6 +47,12 @@ The 14 datasets are third-party benchmarks and are not redistributed here. Downl
 
 Run all commands from the repository root. Outputs are written to `outputs/`.
 
+0. Development dataset preparation, canonical schema mapping and leakage audit (10 datasets):
+   ```bash
+   python src/10_prepare_dev_datasets.py
+   ```
+   Output: `data/dev_clean_parquet/*.parquet` (at most 100,000 flows per dataset), `outputs/dev_schema_and_leakage_audit.csv`
+
 1. Development suite check and locked V3.1 coverage metric (90 pairs):
    ```bash
    python src/11_dev_health_and_v31_check.py

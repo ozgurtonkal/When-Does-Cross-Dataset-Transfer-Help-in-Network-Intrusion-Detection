@@ -23,20 +23,10 @@ The datasets below are public benchmarks owned by their providers. They are not 
 
 ```
 data/
-  dev_clean_parquet/        10 development datasets, one parquet file each
-    BoT_IoT.parquet
-    CICIDS2017.parquet
-    CICIoT2023.parquet
-    CIDDS_001.parquet
-    CSE_CIC_IDS2018.parquet
-    CTU_13.parquet
-    Edge_IIoTset.parquet
-    HIKARI_2021.parquet
-    TON_IoT.parquet
-    UNSW_NB15.parquet
-  <raw hold-out files>      original CSV/TXT files of the 4 hold-out datasets, any subfolder
+  raw_dev/                  original files of the 10 development datasets, one subfolder per dataset
+  <raw hold-out files>      original CSV/TXT files of the 4 hold-out datasets, any subfolder outside raw_dev/
 ```
 
-Each development parquet file contains the canonical features listed in `src/utils_canonical_features.py` (the subset available for that dataset, see `results/feature_inventory_14datasets.csv`) and a binary label column `label_binary`.
+`src/10_prepare_dev_datasets.py` finds the development files under `data/raw_dev/` by dataset name (for example `bot_iot`, `cicids2017`, `unsw_nb15` in the folder or file name), skips NetFlow-derived versions (NF-*), maps the columns to the canonical schema, removes leakage columns, draws at most 100,000 flows per dataset with seed 2026 and writes `data/dev_clean_parquet/`. Each parquet file holds the canonical features available for that dataset (see `results/feature_inventory_14datasets.csv`) and a binary label column `label_binary`.
 
 `src/12_prepare_holdout_datasets.py` scans `data/` for the raw hold-out files, maps them to the canonical schema, removes leakage columns (addresses, ports, identifiers, timestamps, TTL and attack sub-labels) and writes `data/holdout_clean_parquet/`.
